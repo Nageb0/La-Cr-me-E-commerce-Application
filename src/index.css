@@ -1,0 +1,143 @@
+@import "tailwindcss"; 
+@plugin "daisyui";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: 'heroSection';
+  src: url(./assets/Fonts/Coiny-Regular.woff2) format("woff2");
+    font-display: swap;
+}
+
+@font-face {
+  font-family: 'heroSectionFrist';
+  src: url(./assets/Fonts/Playball-Regular.woff2) format("woff2");
+    font-display: swap;
+}
+:root {
+  --skeleton-base: #fff8f0;
+  --skeleton-highlight: #f8f8f8;
+}
+
+.dark {
+  --skeleton-base: #22203A;
+  --skeleton-highlight: #b0498844;
+}
+
+@theme {
+    --color-dark-color : #111827 ;
+    --color-lark-color : #22203A;
+    --color-lark-font : #f7f4db;
+    --color-dark-font : #e4e3cf;
+    --color-whitee : #fff8f0;
+    --color-lightt :#a93b4b;
+    --color-text : #8b313c;
+    --color-dark-color-icon : #FF66C4;
+    --color-font-color-nav : #e4e3cf ;
+    --font-roboto: "Roboto", sans-serif;
+    --my-gradient: linear-gradient(90deg, #fff 10% , #ff66c4 30% , #ffe375 100%) ;
+}
+
+.border-gradient {
+  background: linear-gradient(90deg, #ff66c4 0%, #ff93d5 45%, #ffe375 100%);
+}
+.gradient-text {
+   background: linear-gradient(90deg, #fff 1% , #ff66c4 50% , #ffe375 100%);
+   background-clip: text;
+   color: transparent;
+   /* -----Hero section palat----- */
+   /* background: #A93B4B;
+      background: linear-gradient(90deg, #a93b4b 10%, #ae5863 58%, #a35a63 87%); */
+}
+.gradient-short-text {
+    background: linear-gradient(90deg, 
+      #ff66c4 5%,
+  #ff93d5 45%,
+  #ffe375 100%);
+  /* -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; */
+  background-clip: text;
+  color: transparent;
+  /* display: inline-block; */
+}
+
+.bg-light {
+  background: linear-gradient(90deg, #a93b4b 10%, #ae5863 58%, #a35a63 87%);
+}
+
+.font-heroSection {
+  font-family: 'heroSection' , sans-serif;
+}
+
+.font-heroSectionFrist {
+  font-family:'heroSectionFrist' , sans-serif ;
+}
+
+
+.box {
+ --mask:
+    radial-gradient(52.84px at 50% 73.5px,#000 99%,#0000 101%) calc(50% - 60px) 0/120px 51% repeat-x,
+    radial-gradient(52.84px at 50% -43.5px,#0000 99%,#000 101%) 50% 30px/120px calc(51% - 30px) repeat-x,
+    radial-gradient(52.84px at 50% calc(100% - 73.5px),#000 99%,#0000 101%) calc(50% - 60px) 100%/120px 51% repeat-x,
+    radial-gradient(52.84px at 50% calc(100% + 43.5px),#0000 99%,#000 101%) 50% calc(100% - 30px)/120px calc(51% - 30px) repeat-x;
+  -webkit-mask: var(--mask);
+          mask: var(--mask);
+}
+
+/* .my-custom-swiper {
+  position: relative;
+}
+
+.my-custom-swiper .swiper-pagination {
+  position: static; 
+  margin-top: 30px; 
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.my-custom-swiper .swiper-pagination-bullet {
+  background-color: rgba(255, 255, 255, 0.5);
+  width: 6px;
+  height: 6px;
+  opacity: 1;
+}
+
+.my-custom-swiper .swiper-pagination-bullet-active {
+  background-color: white;
+}
+
+.my-custom-swiper .swiper-slide {
+  display: flex;
+  justify-content: center;
+} */
+
+
+
+
+ .my-custom-swiper {
+          padding-bottom: 4rem; 
+        }
+        .my-custom-swiper .swiper-pagination-bullet {
+          background-color: rgba(255, 255, 255, 0.5 );
+          width: 8px;
+          height: 8px;
+          opacity: 1;
+        }
+          .my-custom-swiper .swiper-slide {
+  display: flex;
+  justify-content: center;
+}
+        .my-custom-swiper .swiper-pagination-bullet-active {
+          background-color: white;
+        } 
+        
+ @media (max-width: 1023px ) {
+            .my-custom-swiper {
+              padding-bottom: 3rem !important;
+            }
+          }
+          @media (min-width: 1024px) {
+            .my-custom-swiper .swiper-pagination {
+              display: none !important;
+            }
+          }
